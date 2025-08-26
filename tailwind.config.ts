@@ -18,6 +18,10 @@ export default {
 			}
 		},
 		extend: {
+			fontFamily: {
+				heading: ['Lato', 'sans-serif'],
+				body: ['Nunito Sans', 'sans-serif'],
+			},
 			colors: {
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
@@ -26,7 +30,17 @@ export default {
 				foreground: 'hsl(var(--foreground))',
 				primary: {
 					DEFAULT: 'hsl(var(--primary))',
+					dark: 'hsl(var(--primary-dark))',
 					foreground: 'hsl(var(--primary-foreground))'
+				},
+				coral: {
+					DEFAULT: 'hsl(var(--coral))',
+					foreground: 'hsl(var(--coral-foreground))',
+					hover: 'hsl(var(--coral-hover))'
+				},
+				sunny: {
+					DEFAULT: 'hsl(var(--sunny))',
+					foreground: 'hsl(var(--sunny-foreground))'
 				},
 				secondary: {
 					DEFAULT: 'hsl(var(--secondary))',
@@ -62,6 +76,21 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				}
+			},
+			spacing: {
+				'18': '4.5rem',
+				'22': '5.5rem',
+			},
+			minHeight: {
+				'button': 'var(--button-height)',
+				'button-sm': 'var(--button-height-sm)',
+			},
+			boxShadow: {
+				'card': 'var(--shadow-card)',
+				'card-lg': 'var(--shadow-lg)',
+			},
+			backgroundImage: {
+				'gradient-brand': 'var(--gradient-brand)',
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
