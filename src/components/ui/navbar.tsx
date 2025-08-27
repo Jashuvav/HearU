@@ -40,6 +40,18 @@ export function Navbar() {
             >
               Support
             </Link>
+            <Link
+              to="/videocall"
+              className="text-muted-foreground hover:text-foreground transition-colors font-medium"
+            >
+              Video Call
+            </Link>
+            <Link
+              to="/chat"
+              className="text-muted-foreground hover:text-foreground transition-colors font-medium"
+            >
+              Chat
+            </Link>
           </nav>
 
           {/* Auth Buttons */}
@@ -91,6 +103,20 @@ export function Navbar() {
                 onClick={() => setIsMenuOpen(false)}
               >
                 Support
+              </Link>
+              <Link
+                to="/videocall"
+                className="text-muted-foreground hover:text-foreground transition-colors font-medium py-2"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                Video Call
+              </Link>
+              <Link
+                to="/chat"
+                className="text-muted-foreground hover:text-foreground transition-colors font-medium py-2"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                Chat
               </Link>
               <div className="flex flex-col space-y-2 pt-3 border-t border-border/40">
                 <Button variant="ghost" asChild>
